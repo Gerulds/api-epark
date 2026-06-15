@@ -1,0 +1,6 @@
+@EparkAPI_HostAddress = http://localhost:5063
+
+GET {{EparkAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
